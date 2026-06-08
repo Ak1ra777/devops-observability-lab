@@ -1,0 +1,6 @@
+services:
+  app:
+    build: ./app
+    container_name: observability-app
+    ports:
+      - "5000:5000"
